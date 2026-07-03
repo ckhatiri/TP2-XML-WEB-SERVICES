@@ -12,11 +12,11 @@ une `date`, un `montant` et une `description`.
 
 | #   | Consigne du TP                                                                                          | Fichier associé                                                                                       |
 | --- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| 1   | Structure graphique de l'arbre XML                                                                      | [01_arbre_xml.svg](01_arbre_xml.svg)                                                                  |
-| 2   | Définition de la DTD + exemple XML conforme                                                             | [02_releve.dtd](02_releve.dtd) — exemple : [02_releve_valide_dtd.xml](02_releve_valide_dtd.xml)       |
-| 3   | Définition du schéma XSD + exemple XML conforme                                                         | [03_releve.xsd](03_releve.xsd) — exemple : [03_releve_valide_xsd.xml](03_releve_valide_xsd.xml)       |
-| 4   | Transformation XSLT vers HTML : affichage de toutes les données, avec totaux des débits et des crédits  | [04_releve_vers_html.xsl](04_releve_vers_html.xsl) → sortie : [04_resultat.html](04_resultat.html)    |
-| 5   | Transformation XSLT vers HTML : affichage des opérations de type CREDIT uniquement                      | [05_operations_credit.xsl](05_operations_credit.xsl) → sortie : [05_resultat_credit.html](05_resultat_credit.html) |
+| 1   | Structure graphique de l'arbre XML                                                                      | [Q1-structure-arbre.svg](Q1-structure-arbre.svg)                                                                  |
+| 2   | Définition de la DTD + exemple XML conforme                                                             | [Q2-releve.dtd](Q2_releve.dtd) — exemple : [Q2-exemple-valide.xml](Q2-exemple-valide.xml)       |
+| 3   | Définition du schéma XSD + exemple XML conforme                                                         | [Q3_releve.xsd](Q3_releve.xsd) — exemple : [Q3_exemple_valide_xsd.xml](Q3_exemple_valide_xsd..xml)       |
+| 4   | Transformation XSLT vers HTML : affichage de toutes les données, avec totaux des débits et des crédits  | [Q4-releve-complet.xsl](Q4-releve-complet.xsl) → sortie : [Q4-releve-complet.html](Q4-releve-complet.html)    |
+| 5   | Transformation XSLT vers HTML : affichage des opérations de type CREDIT uniquement                      | [Q5-operations-credit.xsl](Q5-operations-credit.xsl) → sortie : [Q5-operations-credit.html](Q5-operations-credit.html) |
 
 ## Contrôles effectués
 
