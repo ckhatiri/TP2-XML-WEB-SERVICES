@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="Verdana, Arial, sans-serif" font-size="14">
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#444"/>
+    </marker>
+  </defs>
+
+  <text x="650" y="25" text-anchor="middle" font-size="18" font-weight="bold">Arbre XML — releve (relevé de compte bancaire)</text>
+
+  <!-- ===================== releve (root) ===================== -->
+  <rect x="545" y="50" width="160" height="50" rx="6" fill="#dce8f7" stroke="#4472a8" stroke-width="1.5"/>
+  <text x="625" y="80" text-anchor="middle" font-weight="bold">releve</text>
+
+  <!-- @RIB -->
+  <line x1="705" y1="75" x2="745" y2="75" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="745" y="60" width="120" height="30" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="805" y="80" text-anchor="middle" font-size="12">@RIB</text>
+
+  <!-- trunk + bar to the 3 children -->
+  <line x1="625" y1="100" x2="625" y2="140" stroke="#444" stroke-width="1.5"/>
+  <line x1="355" y1="140" x2="895" y2="140" stroke="#444" stroke-width="1.5"/>
+  <line x1="355" y1="140" x2="355" y2="180" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="625" y1="140" x2="625" y2="180" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="895" y1="140" x2="895" y2="180" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- ===================== dateReleve ===================== -->
+  <rect x="265" y="180" width="180" height="50" rx="6" fill="#dce8f7" stroke="#4472a8" stroke-width="1.5"/>
+  <text x="355" y="210" text-anchor="middle" font-weight="bold">dateReleve</text>
+  <text x="355" y="250" text-anchor="middle" font-size="12" fill="#555">(#PCDATA — texte)</text>
+
+  <!-- ===================== solde ===================== -->
+  <rect x="535" y="180" width="180" height="50" rx="6" fill="#dce8f7" stroke="#4472a8" stroke-width="1.5"/>
+  <text x="625" y="210" text-anchor="middle" font-weight="bold">solde</text>
+  <text x="625" y="250" text-anchor="middle" font-size="12" fill="#555">(#PCDATA — texte)</text>
+
+  <!-- ===================== operations ===================== -->
+  <rect x="805" y="180" width="180" height="50" rx="6" fill="#dce8f7" stroke="#4472a8" stroke-width="1.5"/>
+  <text x="895" y="210" text-anchor="middle" font-weight="bold">operations</text>
+
+  <!-- @dateDebut / @dateFin -->
+  <line x1="985" y1="195" x2="1015" y2="195" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="1015" y1="195" x2="1015" y2="235" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="1015" y1="195" x2="1045" y2="195" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="1015" y1="235" x2="1045" y2="235" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="1045" y="180" width="150" height="30" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="1120" y="200" text-anchor="middle" font-size="12">@dateDebut</text>
+  <rect x="1045" y="220" width="150" height="30" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="1120" y="240" text-anchor="middle" font-size="12">@dateFin</text>
+
+  <!-- trunk to operation (1..N) -->
+  <line x1="895" y1="230" x2="895" y2="300" stroke="#444" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="912" y="272" font-size="12" font-style="italic" fill="#555">1..N</text>
+
+  <!-- ===================== operation ===================== -->
+  <rect x="805" y="300" width="180" height="50" rx="6" fill="#dce8f7" stroke="#4472a8" stroke-width="1.5"/>
+  <text x="895" y="330" text-anchor="middle" font-weight="bold">operation</text>
+  <text x="895" y="370" text-anchor="middle" font-size="12" fill="#555">(EMPTY — élément vide)</text>
+
+  <!-- trunk + bar to the 4 attributes -->
+  <line x1="895" y1="350" x2="895" y2="390" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="430" y1="390" x2="1165" y2="390" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="430" y1="390" x2="430" y2="430" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="675" y1="390" x2="675" y2="430" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="920" y1="390" x2="920" y2="430" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="1165" y1="390" x2="1165" y2="430" stroke="#b8962f" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <rect x="340" y="430" width="180" height="40" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="430" y="454" text-anchor="middle" font-size="12">@type (CREDIT|DEBIT)</text>
+
+  <rect x="585" y="430" width="180" height="40" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="675" y="454" text-anchor="middle" font-size="12">@date</text>
+
+  <rect x="830" y="430" width="180" height="40" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="920" y="454" text-anchor="middle" font-size="12">@montant</text>
+
+  <rect x="1055" y="430" width="220" height="40" rx="4" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="1165" y="454" text-anchor="middle" font-size="12">@description (optionnel)</text>
+
+  <!-- ===================== legend ===================== -->
+  <rect x="20" y="430" width="290" height="100" fill="#ffffff" stroke="#999" stroke-width="1"/>
+  <rect x="35" y="445" width="18" height="18" fill="#dce8f7" stroke="#4472a8"/>
+  <text x="60" y="459" font-size="13">Élément (balise XML)</text>
+  <rect x="35" y="472" width="18" height="18" fill="#fdf3d0" stroke="#b8962f"/>
+  <text x="60" y="486" font-size="13">Attribut</text>
+  <text x="35" y="512" font-size="12" font-style="italic" fill="#555">Trait plein = élément fils · pointillé = attribut</text>
+
+</svg>
